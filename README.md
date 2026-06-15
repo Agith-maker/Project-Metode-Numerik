@@ -1,16 +1,14 @@
 # Tugas Metode Numerik
 
-### Solusi Soal 11.1 – 11.28
-
 ---
 
 ## Identitas Mahasiswa
 
 | Keterangan      | Detail                  |
 | --------------- | ----------------------- |
-| **Nama**        | [Nama Mahasiswa]        |
-| **NIM**         | [Nomor Induk Mahasiswa] |
-| **Kelas**       | [Kelas]                 |
+| **Nama**        | Nofragithos M Maugo     |
+| **NIM**         | F5512520064             |
+| **Kelas**       | TI B                    |
 | **Semester**    | 2                       |
 | **Mata Kuliah** | Metode Numerik          |
 | **Fakultas**    | Teknik                  |
