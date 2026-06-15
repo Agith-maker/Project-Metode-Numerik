@@ -1,0 +1,23 @@
+================================================================
+  CARA MENGGUNAKAN
+  UAS Metode Numerik Bab 11
+================================================================
+
+1. INSTALL LIBRARY
+   pip install -r requirements.txt
+
+2. JALANKAN FILE
+   python soal11_01.py
+   python soal11_02.py
+   ... dst ...
+
+3. HASIL
+   Output ditampilkan di terminal
+
+================================================================
+DAFTAR FILE
+
+soal11_01.py - soal11_28.py
+(28 soal total)
+
+================================================================
